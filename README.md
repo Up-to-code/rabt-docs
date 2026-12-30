@@ -4,7 +4,7 @@
 
 15 implementation guides for web developers, including Next.js, React, Render, the website widget and the JavaScript measurement SDK.
 
-[Open the site](https://up-to-code.github.io/rabt-docs/) · [Watch the compressed desktop walkthrough](media/demo.mp4)
+[Open the site](https://docs.rabt.media/) · [Watch the compressed desktop walkthrough](media/demo.mp4)
 
 ![Home](media/home.png)
 ![Search results](media/search.png)
@@ -13,6 +13,6 @@
 
 ## Developer guides
 
-[Quickstart](https://up-to-code.github.io/rabt-docs/) · [SDK reference](https://up-to-code.github.io/rabt-docs/reference/) · [Next.js](https://up-to-code.github.io/rabt-docs/nextjs/) · [React](https://up-to-code.github.io/rabt-docs/react/) · [Render](https://up-to-code.github.io/rabt-docs/render/) · [Analytics](https://up-to-code.github.io/rabt-docs/analytics/)
+[Quickstart](https://docs.rabt.media/) · [SDK reference](https://docs.rabt.media/reference/) · [Next.js](https://docs.rabt.media/nextjs/) · [React](https://docs.rabt.media/react/) · [Render](https://docs.rabt.media/render/) · [Analytics](https://docs.rabt.media/analytics/)
 
 This repository contains the static release for GitHub Pages. The source project maintains the guides and builds this distribution.
